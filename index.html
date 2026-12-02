@@ -419,56 +419,10 @@ class nginx (
 
 ???
 
-* example class of three resources. A resources describes one specific thing on a system
-
----
-.left-column[
-## Puppet
-### Was?
-### Wie?
-]
-
-.right-column[
-* Ein oder mehrere Klassen bilden ein Puppet Modul
-
-  * glorifiziertes .tar.gz Archiv
-
-* Ähnlich eines Ruby Gems oder Python Paketes
-
-]
-<a href='https://betadots.de' alt='company website betadots'><img src="logo-1181x1181.png" alt="drawing" style="position: fixed; bottom: 12px; left: 20px; width: 100px;"/></a>
-.footnote[[bastelfreak](https://github.com/bastelfreak) für [@voxpupuli](https://fosstodon.org/@voxpupuli)]
-
-???
-
+* Beispielklasse. mehrere klassen ergeben ein modul. ein modul wird in einem git repo verwaltet
+* man baut ein modul pro softwarekomponent. z.b. apache2, nginx, mariadb, patroni
 ---
 
-count: false
-
-.left-column[
-## Puppet
-### Was?
-### Wie?
-]
-
-.right-column[
-* Ein oder mehrere Klassen bilden ein Puppet Modul
-
-  * glorifiziertes .tar.gz Archiv
-
-* Ähnlich eines Ruby Gems oder Python Paketes
-
-* Meistens lebt ein Modul in einem Git(Hub) Repo
-
-* Ein Modul verwaltet eine Software Komponente
-]
-<a href='https://betadots.de' alt='company website betadots'><img src="logo-1181x1181.png" alt="drawing" style="position: fixed; bottom: 12px; left: 20px; width: 100px;"/></a>
-.footnote[[bastelfreak](https://github.com/bastelfreak) für [@voxpupuli](https://fosstodon.org/@voxpupuli)]
-
-???
-
-* grouping resources based on software component makes modules exchangeable and composable!
----
 class: center, middle, inverse
 
 # Wer benutzt<br> Open Source Software?
@@ -701,10 +655,11 @@ count: false
 
 ???
 
-* 2021: 161 members in the GitHub org with merge access
-* now: 187
+* Jeder punkt ist ein Vortrag über Vox Pupuli oder von Vox Pupuli Mitgliedern.
+* Vox Pupuli wächst kontinuierlich
+* Leute kommen und gehen, aber wachstum ist vorhanden
+* wachstum ist nicht zu schnell. dadurch bleibt der ursprüngliche Gedanke von Vox Pupuli erhalten und kann neuen Mitgliedern vermittelt werden
 
-* every dot marks a presentation about or related to vox pupuli
 ---
 
 .left-column[
@@ -814,6 +769,10 @@ count: false
 * We provide letter of recognitions or kinda an employment reference
 
 * fryher viele admins von legacy infra
+
+* Warum erzähle ich das? Aus technischer sicht sind das alles sehr unterschiedliche menschen. Uns alle eint, oder verbindet, dass wir an dem ecosystem arbeiten wollen.
+
+* bei einem arbeitgeber ist das nicht so, da verbindet angestellte im zweifellsfall nur ,dass sie geld am ende das monats wollen. alle bei vox pupuli haben eine intrinsische motivation mitzuarbeiten
 
 ---
 
@@ -965,6 +924,10 @@ count: false
 
 <a href='https://betadots.de' alt='company website betadots'><img src="logo-1181x1181.png" alt="drawing" style="position: fixed; bottom: 12px; left: 20px; width: 100px;"/></a>
 .footnote[[bastelfreak](https://github.com/bastelfreak) für [@voxpupuli](https://fosstodon.org/@voxpupuli)]
+
+???
+
+* Wir wissen jetzt wie Vox Pupuli entstanden ist und was es macht
 
 ---
 
@@ -1129,8 +1092,6 @@ class: center, middle, inverse
 ]
 
 .right-column[
-* Vox Pupuli startet das OpenVoxProject
-
 * Neue GitHub Organisation
 
   * Macht es später einfacher falls ein Teil des Projekts zur Linux Foundation oder ähnliches wechseln soll
@@ -1152,8 +1113,6 @@ count: false
 ]
 
 .right-column[
-* Vox Pupuli startet das OpenVoxProject
-
 * Neue GitHub Organisation
 
   * Macht es später einfacher falls ein Teil des Projekts zur Linux Foundation oder ähnliches wechseln soll
@@ -1256,6 +1215,55 @@ count: false
 * man kann PRs aufmachen und leute schauen sich die auch an
 
 * Die community hat mehr maintainer als Perforce
+
+* Wir stellen ein framework zur verfügung. ein Nutzer findet einen bug? man kann einen test einreichen. man will einen bugfix einreichen? unsere CI baut dir pakete.
+*  früher ging das nicht. man ging mit seinem anliegen zu perforce und musste hoffen, dass jemand von denen es einbaut. perforce hat essentielle pipelines privat gestellt und sich dann beschwert, sie würden in anfragen ertrinken.
+
+---
+
+.left-column[
+## OpenVox
+### Was?
+### Wie?
+]
+
+.right-column[
+![img](flowchart.svg)
+]
+
+<a href='https://betadots.de' alt='company website betadots'><img src="logo-1181x1181.png" alt="drawing" style="position: fixed; bottom: 12px; left: 20px; width: 100px;"/></a>
+.footnote[[bastelfreak](https://github.com/bastelfreak) für [@voxpupuli](https://fosstodon.org/@voxpupuli)]
+
+---
+
+
+.left-column[
+## OpenVox
+### Was?
+### Wie?
+]
+
+.right-column[
+![img](voxpupuli.svg)
+]
+
+<a href='https://betadots.de' alt='company website betadots'><img src="logo-1181x1181.png" alt="drawing" style="position: fixed; bottom: 12px; left: 20px; width: 100px;"/></a>
+.footnote[[bastelfreak](https://github.com/bastelfreak) für [@voxpupuli](https://fosstodon.org/@voxpupuli)]
+
+---
+
+.left-column[
+## OpenVox
+### Was?
+### Wie?
+]
+
+.right-column[
+![img](voxpupuli-sigs.svg)
+]
+
+<a href='https://betadots.de' alt='company website betadots'><img src="logo-1181x1181.png" alt="drawing" style="position: fixed; bottom: 12px; left: 20px; width: 100px;"/></a>
+.footnote[[bastelfreak](https://github.com/bastelfreak) für [@voxpupuli](https://fosstodon.org/@voxpupuli)]
 
 ---
 
