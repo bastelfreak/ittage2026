@@ -408,7 +408,7 @@ class nginx (
     ensure => 'installed',
   }
   -> file { '/etc/nginx/nginx.conf':
-    ensure => 'file',
+    ensure  => 'file',
     content => $content,
   }
   ~> service { 'nginx':
